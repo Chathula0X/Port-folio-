@@ -1,8 +1,10 @@
-function App (){
+function App() {
   return (
-
-    <div>Hello React!</div>
-
+    <div className="min-h-screen bg-gray-900 flex items-center justify-center">
+      <h1 className="text-5xl font-bold text-white">
+        Hello Tailwind CSS!
+      </h1>
+    </div>
   )
 }
 
